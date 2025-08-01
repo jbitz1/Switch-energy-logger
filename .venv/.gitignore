@@ -1,0 +1,6 @@
+*# .gitignore
+.env           
+*.log          
+*.csv          
+__pycache__/
+Prototype Iteration Report_ Iteration NW - 01.docx
